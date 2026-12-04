@@ -444,7 +444,7 @@ export default [
 	g("metaphor", "メタファー:リファンタジオ", "Metaphor: ReFantazio", 2024, "アトラス(スタジオ・ゼロ)", "pc ps4 ps5 xsx", "rpg", "recommended",
 		"王の座をかけた選挙の旅をする、ファンタジー世界のRPG。",
 		"『ペルソナ』のチームによる新たなファンタジー。"),
-	g("monster-hunter-wilds", "モンスターハンターワイルズ", "Monster Hunter Wilds", 2025, "カプコン", "ps5 xsx pc", "action-rpg online", "recommended",
+	g("monster-hunter-wilds", "モンスターハンターワイルズ", "Monster Hunter Wilds", 2025, "カプコン", "switch2 ps5 xsx pc", "action-rpg online", "recommended",
 		"天候が激変する禁足地で狩りをする、シリーズ最新作。",
 		"シームレスなフィールドと移動の快適さで、狩りの間口が広がった。"),
 	g("split-fiction", "Split Fiction", "Split Fiction", 2025, "Hazelight Studios", "pc ps5 xsx switch2", "action-adventure party", "recommended",
