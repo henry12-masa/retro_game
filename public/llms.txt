@@ -1,0 +1,27 @@
+# 遊び継ぐ
+
+> 1972年の『ポン』から最新作まで、いま遊ぶ価値のあるゲームを年代・ジャンル・機種で横断するキュレーションサイト。
+
+- 公開URL: https://game-curation.napoblog.com/
+- 運営: [ナポブログ](https://napoblog.com/)
+
+## 主なページ
+
+- [トップ](https://game-curation.napoblog.com/)
+- [ゲーム一覧(年代・ジャンル・機種・推し度で絞り込み)](https://game-curation.napoblog.com/games)
+- [年表](https://game-curation.napoblog.com/timeline)
+- [特集](https://game-curation.napoblog.com/posts)
+- [検索](https://game-curation.napoblog.com/search)
+- [このサイトについて](https://game-curation.napoblog.com/pages/about)
+- [機種ガイド](https://game-curation.napoblog.com/hardware)
+- [全ソフト名簿(30機種・約4.8万本)](https://game-curation.napoblog.com/catalog)
+- [プライバシーポリシー](https://game-curation.napoblog.com/privacy)
+
+## 機械可読データ
+
+- [サイトマップ](https://game-curation.napoblog.com/sitemap.xml)
+- [RSSフィード](https://game-curation.napoblog.com/rss.xml)
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
