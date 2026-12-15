@@ -134703,6 +134703,148 @@
 				}
 			},
 			{
+				"id": "game-gta6",
+				"slug": "gta6",
+				"status": "published",
+				"data": {
+					"title": "グランド・セフト・オートVI",
+					"title_en": "Grand Theft Auto VI",
+					"release_year": 2026,
+					"developer": "Rockstar Games",
+					"tier": "recommended",
+					"summary": "マイアミをモチーフにしたバイスシティと架空の州レオニダを舞台に、ジェイソンとルシアの2人を描く『GTA』のナンバリング最新作。",
+					"curator_note": "シリーズが描いてきた「街」を、文化や暮らしの細部まで作り込んだ。",
+					"content": [
+						{
+							"_type": "block",
+							"_key": "gta6-b0",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5ug",
+									"text": "どんなゲーム",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b1",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5uh",
+									"text": "2026年11月19日にPS5とXbox Series X|S向けに発売された、『グランド・セフト・オートV』以来のナンバリング作品。舞台はマイアミをモチーフにしたバイスシティと、それを含む架空の州レオニダ。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b2",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5ui",
+									"text": "遊びどころ",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b3",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5uj",
+									"text": "主人公はジェイソンとルシアの2人。簡単なはずの仕事がしくじり、レオニダ州全体に広がる犯罪の陰謀に巻き込まれた2人が、生き延びるために互いを頼る物語になっている。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b4",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5uk",
+									"text": "ゲーム史の中で",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b5",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5ul",
+									"text": "バイスシティは2002年の『グランド・セフト・オート・バイスシティ』以来の舞台。海沿いの高級住宅地や繁華街、移民の文化が色濃い地域、郊外、湿地帯まで、場所ごとに違う暮らしが作り込まれている。2026年12月の「The Game Awards 2026」では、ゲーム・オブ・ザ・イヤーを含む8部門を受賞した。",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b6",
+							"style": "h3",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5um",
+									"text": "こんな人におすすめ",
+									"marks": []
+								}
+							]
+						},
+						{
+							"_type": "block",
+							"_key": "gta6-b7",
+							"style": "normal",
+							"markDefs": [],
+							"children": [
+								{
+									"_type": "span",
+									"_key": "gta6-s5un",
+									"text": "『GTA』の街を走り回るのが好きだった人、2人の主人公を追う犯罪ドラマを腰を据えて遊びたい人に。",
+									"marks": []
+								}
+							]
+						}
+					],
+					"amazon_query": ""
+				},
+				"taxonomies": {
+					"era": [
+						"now"
+					],
+					"genre": [
+						"open-world",
+						"action"
+					],
+					"platform": [
+						"ps5",
+						"xsx"
+					]
+				}
+			},
+			{
 				"id": "game-tales-of-eternia-remaster",
 				"slug": "tales-of-eternia-remaster",
 				"status": "published",
@@ -134723,7 +134865,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5ug",
+									"_key": "tales-of-eternia-remaster-s5uo",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -134737,7 +134879,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5uh",
+									"_key": "tales-of-eternia-remaster-s5up",
 									"text": "互いに見上げ合う2つの世界インフェリアとセレスティアを舞台にした、2000年のPS用RPGのリマスター。2026年10月に発売され、2005年のPSP版がもとになっている。",
 									"marks": []
 								}
@@ -134751,7 +134893,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5ui",
+									"_key": "tales-of-eternia-remaster-s5uq",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -134765,7 +134907,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5uj",
+									"_key": "tales-of-eternia-remaster-s5ur",
 									"text": "ストーリーやマップ、隠し要素には手を加えず、遊びやすくする機能を足している。戦闘を自動で済ませる高速モードや、経験値や与えるダメージを増やすブースト機能があり、逆に経験値とガルドを0倍にもできる。目的地や貴重品を示すアイコン、オートセーブ、イベントのスキップ、2周目以降の引き継ぎも加わった。",
 									"marks": []
 								}
@@ -134779,7 +134921,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5uk",
+									"_key": "tales-of-eternia-remaster-s5us",
 									"text": "ゲーム史の中で",
 									"marks": []
 								}
@@ -134793,7 +134935,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5ul",
+									"_key": "tales-of-eternia-remaster-s5ut",
 									"text": "オリジナル版は、シリーズで初めて「秘奥義」が登場した作品とされる。グラフィックと効果音は「リマスター」と「オリジナル」を切り替えられ、当時の見た目でも遊べる。",
 									"marks": []
 								}
@@ -134807,7 +134949,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5um",
+									"_key": "tales-of-eternia-remaster-s5uu",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -134821,7 +134963,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "tales-of-eternia-remaster-s5un",
+									"_key": "tales-of-eternia-remaster-s5uv",
 									"text": "昔遊んだ人、PS時代のテイルズを今の機種で遊びたい人に。",
 									"marks": []
 								}
@@ -134868,7 +135010,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5uo",
+									"_key": "resident-evil-requiem-s5uw",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -134882,7 +135024,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5up",
+									"_key": "resident-evil-requiem-s5ux",
 									"text": "FBIの分析官グレース・アッシュクロフトは、母が亡くなった因縁の場所で起きた事件を追う。一方、レオン・S・ケネディもまた事件に関わっていく。",
 									"marks": []
 								}
@@ -134896,7 +135038,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5uq",
+									"_key": "resident-evil-requiem-s5uy",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -134910,7 +135052,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5ur",
+									"_key": "resident-evil-requiem-s5uz",
 									"text": "一人称視点と三人称視点を切り替えて遊べる。シリーズの舞台であるラクーンシティにつながる物語は、長年のファンにとって特別な意味を持つ。2026年2月27日に発売された。",
 									"marks": []
 								}
@@ -134924,7 +135066,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5us",
+									"_key": "resident-evil-requiem-s5v0",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -134938,7 +135080,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5ut",
+									"_key": "resident-evil-requiem-s5v1",
 									"text": "一人称と三人称を切り替えて、2人の主人公の視点で事件を追う。",
 									"marks": []
 								}
@@ -134952,7 +135094,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5uu",
+									"_key": "resident-evil-requiem-s5v2",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -134966,7 +135108,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "resident-evil-requiem-s5uv",
+									"_key": "resident-evil-requiem-s5v3",
 									"text": "バイオハザードシリーズのファンに。",
 									"marks": []
 								}
@@ -135011,7 +135153,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5uw",
+									"_key": "ff-resonance-s5v4",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135025,7 +135167,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5ux",
+									"_key": "ff-resonance-s5v5",
 									"text": "2026年10月に発売された、スクウェア・エニックスの新作RPG。開発はランカース。クリスタルをめぐる「復讐と絆の物語」を、シリーズで初めてHD-2Dのグラフィックで描く。主人公はレイン。",
 									"marks": []
 								}
@@ -135039,7 +135181,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5uy",
+									"_key": "ff-resonance-s5v6",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135053,7 +135195,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5uz",
+									"_key": "ff-resonance-s5v7",
 									"text": "戦闘はおなじみのターン制コマンドバトルで、ジョブシステムを備える。歴代『FF』の主人公たちの想いの結晶「ビジョン」を装備して戦い、ビジョンと共鳴して必殺技を放てる。幻獣との共闘や、チョコボ・飛空艇での世界の探索もある。",
 									"marks": []
 								}
@@ -135067,7 +135209,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5v0",
+									"_key": "ff-resonance-s5v8",
 									"text": "ゲーム史の中で",
 									"marks": []
 								}
@@ -135081,7 +135223,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5v1",
+									"_key": "ff-resonance-s5v9",
 									"text": "「もし『ファイナルファンタジー』がドットのまま進化を遂げていたら」というコンセプトで作られた作品。ドットのキャラクターが動くHD-2Dの世界に加え、ムービーやイベントシーンでは3DCGをドット絵のように見せる表現も使っている。",
 									"marks": []
 								}
@@ -135095,7 +135237,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5v2",
+									"_key": "ff-resonance-s5va",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135109,7 +135251,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "ff-resonance-s5v3",
+									"_key": "ff-resonance-s5vb",
 									"text": "ドット絵の頃の『FF』が好きな人、ジョブを組み合わせてパーティを育てるRPGが好きな人に。",
 									"marks": []
 								}
@@ -135155,7 +135297,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v4",
+									"_key": "pokemon-pokopia-s5vc",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135169,7 +135311,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v5",
+									"_key": "pokemon-pokopia-s5vd",
 									"text": "ポケモンたちの技を覚えて、地形を整えたり建物を作ったりしながら、ポケモンたちが暮らせる場所を広げていく。",
 									"marks": []
 								}
@@ -135183,7 +135325,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v6",
+									"_key": "pokemon-pokopia-s5ve",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -135197,7 +135339,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v7",
+									"_key": "pokemon-pokopia-s5vf",
 									"text": "2026年3月にSwitch 2で発売された。開発はコーエーテクモゲームスのω-Forceで、『ドラゴンクエストビルダーズ2』の開発者も参加している。",
 									"marks": []
 								}
@@ -135211,7 +135353,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v8",
+									"_key": "pokemon-pokopia-s5vg",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135225,7 +135367,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5v9",
+									"_key": "pokemon-pokopia-s5vh",
 									"text": "ポケモンの技を使って地形を整え、ポケモンたちが暮らす場所を作る。",
 									"marks": []
 								}
@@ -135239,7 +135381,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5va",
+									"_key": "pokemon-pokopia-s5vi",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135253,7 +135395,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "pokemon-pokopia-s5vb",
+									"_key": "pokemon-pokopia-s5vj",
 									"text": "戦わないポケモンを楽しみたい人に。",
 									"marks": []
 								}
@@ -135296,7 +135438,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vc",
+									"_key": "mario-tennis-fever-s5vk",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135310,7 +135452,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vd",
+									"_key": "mario-tennis-fever-s5vl",
 									"text": "ショットの打ち分けに加え、ラケットごとに違う特殊なショットを使って試合の流れを変えられる。",
 									"marks": []
 								}
@@ -135324,7 +135466,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5ve",
+									"_key": "mario-tennis-fever-s5vm",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -135338,7 +135480,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vf",
+									"_key": "mario-tennis-fever-s5vn",
 									"text": "2026年2月にSwitch 2で発売された。家族や友だちと遊ぶパーティーゲームとしても楽しめる。",
 									"marks": []
 								}
@@ -135352,7 +135494,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vg",
+									"_key": "mario-tennis-fever-s5vo",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135366,7 +135508,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vh",
+									"_key": "mario-tennis-fever-s5vp",
 									"text": "フィーバーラケットの特殊なショットで、試合の流れを変える。",
 									"marks": []
 								}
@@ -135380,7 +135522,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vi",
+									"_key": "mario-tennis-fever-s5vq",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135394,7 +135536,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "mario-tennis-fever-s5vj",
+									"_key": "mario-tennis-fever-s5vr",
 									"text": "家族で遊べるスポーツゲームを探している人に。",
 									"marks": []
 								}
@@ -135437,7 +135579,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vk",
+									"_key": "monster-hunter-stories-3-s5vs",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135451,7 +135593,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vl",
+									"_key": "monster-hunter-stories-3-s5vt",
 									"text": "モンスターの巣から卵を持ち帰って育て、仲間にして一緒に戦う。戦闘は3すくみの攻撃を読み合うコマンドバトル。",
 									"marks": []
 								}
@@ -135465,7 +135607,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vm",
+									"_key": "monster-hunter-stories-3-s5vu",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -135479,7 +135621,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vn",
+									"_key": "monster-hunter-stories-3-s5vv",
 									"text": "2026年3月に発売された。アクションが苦手な人でもモンハンの世界を楽しめるシリーズ。",
 									"marks": []
 								}
@@ -135493,7 +135635,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vo",
+									"_key": "monster-hunter-stories-3-s5vw",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135507,7 +135649,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vp",
+									"_key": "monster-hunter-stories-3-s5vx",
 									"text": "卵から育てたモンスターと、3すくみの読み合いで戦う。",
 									"marks": []
 								}
@@ -135521,7 +135663,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vq",
+									"_key": "monster-hunter-stories-3-s5vy",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135535,7 +135677,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "monster-hunter-stories-3-s5vr",
+									"_key": "monster-hunter-stories-3-s5vz",
 									"text": "アクションが苦手でもモンハンを楽しみたい人に。",
 									"marks": []
 								}
@@ -135580,7 +135722,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vs",
+									"_key": "crimson-desert-s5w0",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135594,7 +135736,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vt",
+									"_key": "crimson-desert-s5w1",
 									"text": "広大な大陸を馬で駆け、さまざまな武器や体術を組み合わせて戦う。巨大なボスとの戦闘や、見ごたえのある自然の描写が特徴。",
 									"marks": []
 								}
@@ -135608,7 +135750,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vu",
+									"_key": "crimson-desert-s5w2",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -135622,7 +135764,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vv",
+									"_key": "crimson-desert-s5w3",
 									"text": "長い延期を経て、2026年3月に発売された。",
 									"marks": []
 								}
@@ -135636,7 +135778,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vw",
+									"_key": "crimson-desert-s5w4",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135650,7 +135792,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vx",
+									"_key": "crimson-desert-s5w5",
 									"text": "馬で広大な大陸を駆け、多彩な武器と体術で巨大なボスに挑む。",
 									"marks": []
 								}
@@ -135664,7 +135806,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vy",
+									"_key": "crimson-desert-s5w6",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135678,7 +135820,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "crimson-desert-s5vz",
+									"_key": "crimson-desert-s5w7",
 									"text": "圧倒的な規模の世界を冒険したい人に。",
 									"marks": []
 								}
@@ -135723,7 +135865,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w0",
+									"_key": "nioh-3-s5w8",
 									"text": "どんなゲーム",
 									"marks": []
 								}
@@ -135737,7 +135879,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w1",
+									"_key": "nioh-3-s5w9",
 									"text": "武器と技を駆使する侍のスタイルと、素早い身のこなしと忍術を使う忍者のスタイルを切り替えて戦う。広い地域を探索できるようにもなった。",
 									"marks": []
 								}
@@ -135751,7 +135893,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w2",
+									"_key": "nioh-3-s5wa",
 									"text": "見どころ",
 									"marks": []
 								}
@@ -135765,7 +135907,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w3",
+									"_key": "nioh-3-s5wb",
 									"text": "2026年2月に発売。『仁王』シリーズの高い難易度と、やり込みの深さを受け継いでいる。",
 									"marks": []
 								}
@@ -135779,7 +135921,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w4",
+									"_key": "nioh-3-s5wc",
 									"text": "遊びどころ",
 									"marks": []
 								}
@@ -135793,7 +135935,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w5",
+									"_key": "nioh-3-s5wd",
 									"text": "侍と忍者の2つのスタイルを切り替えて、戦国の妖怪と戦う。",
 									"marks": []
 								}
@@ -135807,7 +135949,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w6",
+									"_key": "nioh-3-s5we",
 									"text": "こんな人におすすめ",
 									"marks": []
 								}
@@ -135821,7 +135963,7 @@
 							"children": [
 								{
 									"_type": "span",
-									"_key": "nioh-3-s5w7",
+									"_key": "nioh-3-s5wf",
 									"text": "シリーズのファンに。",
 									"marks": []
 								}
